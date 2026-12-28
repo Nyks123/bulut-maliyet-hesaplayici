@@ -1,0 +1,17 @@
+digraph G {
+graph [rankdir=TB,bgcolor="white",pad=.2,nodesep=.22,ranksep=.3]
+node [shape=box,style="rounded,filled",fillcolor="#eef4fb",color="#87a9ce",fontname="DejaVu Sans",fontsize=12,margin=".2,.12"]
+edge [color="#6485a8",arrowsize=.7]
+A [label="Başla",shape=oval,fillcolor="#dceaf9"]
+B [label="Günlük istek sayısını al"]
+C [label="fiyatlar.json dosyasını oku"]
+D [label="Aylık istek = günlük × 30"]
+E [label="Ücretsiz kota aşıldı mı?",shape=diamond]
+F [label="API maliyeti = 0"]
+G [label="Ücretli dilimleri ayrı ayrı\nhesapla ve topla"]
+H [label="Abone eşdeğeri = aylık / 500\nNet gelir = abone × 2,99 × 0,85"]
+I [label="Kâr = net gelir − API − 100 $"]
+J [label="Sonuçları göster\nStandart çıktıları üret"]
+K [label="Bitir",shape=oval,fillcolor="#dceaf9"]
+A->B->C->D->E; E->F [label=" Hayır",fontname="DejaVu Sans"]; E->G [label=" Evet",fontname="DejaVu Sans"]; F->H; G->H; H->I->J->K
+}
