@@ -1,0 +1,12 @@
+{
+  "ucretli_aylik_ilk_istek": 1001,
+  "ucretli_gunluk_ilk_istek": 34,
+  "ilk_karli_gunluk_istek": 917,
+  "ay_gun": 30,
+  "is_modeli": {
+    "abonelik_usd": 2.99,
+    "tarama_hakki": 500,
+    "komisyon_orani": 0.15,
+    "sabit_gider_usd": 100
+  }
+}
