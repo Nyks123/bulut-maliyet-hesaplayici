@@ -1,0 +1,18 @@
+{
+  "servis": "Google Cloud Vision API - Label Detection",
+  "para_birimi": "USD",
+  "ay_gun": 30,
+  "ucretsiz_sinir": 1000,
+  "kademeler": [
+    {"aylik_ust_sinir": 1000, "1000_istek_fiyati": 0, "kaynak": "https://cloud.google.com/vision/pricing", "erisim_tarihi": "2026-12-28"},
+    {"aylik_ust_sinir": 5000000, "1000_istek_fiyati": 1.50, "kaynak": "https://cloud.google.com/vision/pricing", "erisim_tarihi": "2026-12-28"},
+    {"aylik_ust_sinir": null, "1000_istek_fiyati": 1.00, "kaynak": "https://cloud.google.com/vision/pricing", "erisim_tarihi": "2026-12-28"}
+  ],
+  "is_modeli": {
+    "abonelik_usd": 2.99,
+    "tarama_hakki": 500,
+    "komisyon_orani": 0.15,
+    "sabit_gider_usd": 100
+  },
+  "not": "Bir fotoğraf = bir Label Detection birimi; standart isteğe bağlı fiyat. İş modeli sunumdaki varsayımdır, gerçek pazar verisi değildir."
+}
